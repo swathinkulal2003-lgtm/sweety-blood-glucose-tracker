@@ -52,8 +52,8 @@ sweety/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd sweety
+git clone https://github.com/swathinkulal2003-lgtm/sweety-blood-glucose-tracker.git
+cd sweety-blood-glucose-tracker
 ```
 
 ### 2. Install backend dependencies
